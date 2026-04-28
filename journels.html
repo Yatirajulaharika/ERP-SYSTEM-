@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Journals & Conferences - ERP</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Reuse the layout styles from your dashboard.html */
+        body { display: flex; height: 100vh; background: #f8f9fc; margin: 0; }
+        .sidebar { width: 260px; background: #2c3e50; color: white; }
+        .main { flex: 1; display: flex; flex-direction: column; }
+        .topbar { height: 70px; background: white; display: flex; justify-content: space-between; align-items: center; padding: 0 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .content { padding: 40px; }
+        
+        /* Table Style for Data */
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        th, td { padding: 15px; text-align: left; border-bottom: 1px solid #eee; }
+        th { background: #4e73df; color: white; }
+        .back-btn { margin-bottom: 20px; display: inline-block; color: #4e73df; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <div style="padding: 20px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1);">
+        <h2 style="color: white; font-size: 1.2rem;">ERP PORTAL</h2>
+    </div>
+    <ul style="list-style: none; padding: 20px 0;">
+        <li style="padding: 15px 25px;"><a href="dashboard.html" style="color: white; text-decoration: none;">← Back to Dashboard</a></li>
+    </ul>
+</div>
+
+<div class="main">
+    <div class="topbar">
+        <div id="welcomeText">Journals & Conferences</div>
+        <button class="logout" onclick="window.location.href='index.html'">Logout</button>
+    </div>
+
+    <div class="content">
+        <a href="dashboard.html" class="back-btn">← Back to Overview</a>
+        <h2>Submitted Journals</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>AI in Modern Education</td>
+                    <td>International Journal</td>
+                    <td>2024-03-15</td>
+                    <td style="color: green;">Published</td>
+                </tr>
+                <tr>
+                    <td>Cloud ERP Architectures</td>
+                    <td>National Conference</td>
+                    <td>2024-04-01</td>
+                    <td style="color: orange;">Under Review</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
